@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/golang:1.27-arm64@sha256:3c5a400594187c64855d25f39d529bcc09d29115309fcbf7e916941a6b551b79 AS build
+FROM ghcr.io/dockhippie/golang:1.27-arm64@sha256:e75e50bb9fb04bc48593b24148fce186274d7b368607b5b197f5fe9727935b1a AS build
 
 ENV MINIO_VERSION=RELEASE.2025-07-23T15-54-02Z
 
@@ -7,7 +7,7 @@ RUN apk add --no-cache perl && \
   cd /srv/app/src && \
   make install
 
-FROM ghcr.io/dockhippie/alpine:latest-arm64@sha256:d8ff6b55d1d4ffe07bf9730caf91a6b2ae33bfcdc2fff3c6c0ba5418d7faf481
+FROM ghcr.io/dockhippie/alpine:latest-arm64@sha256:2f51145da260de50d7362e928c2f888e89e946630cd06e40280b4fe5ef216864
 
 VOLUME ["/var/lib/minio"]
 EXPOSE 9000 9001
