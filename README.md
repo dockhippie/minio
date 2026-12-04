@@ -2,6 +2,10 @@
 
 [![Docker Build](https://github.com/dockhippie/minio/actions/workflows/docker.yml/badge.svg)](https://github.com/dockhippie/minio/actions/workflows/docker.yml) [![GitHub Repo](https://img.shields.io/badge/github-repo-yellowgreen)](https://github.com/dockhippie/minio)
 
+> This repository have ben archived because the Minio doe not receive any
+> development anymore, and all related archives have been removed. You should
+> switch to something else like Garage or anything else.
+
 These are docker images for [MinIO][upstream] running on our
 [Alpine Linux image][parent].
 
